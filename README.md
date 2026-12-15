@@ -3,9 +3,9 @@
 
 # Hi, I'm Ayushmaan Joshi
 
-### Computer Science Engineering Student | AI & ML Enthusiast
+### Computer Science Engineering Student | AI/ML Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning+Enthusiast;Python+Developer;Exploring+Generative+AI;Building+Projects+%26+Learning+Every+Day" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Interested+in+Explainable+AI+%26+GenAI;Turning+Ideas+Into+Projects" />
 
 </div>
 
@@ -13,11 +13,12 @@
 
 ## About Me
 
-- Computer Science Engineering student passionate about technology.
-- Interested in Artificial Intelligence, Machine Learning and Deep Learning.
-- Exploring Generative AI, LLMs and Computer Vision.
-- Enjoy building practical projects and experimenting with new technologies.
-- Always learning and improving my development skills.
+I'm a Computer Science Engineering student interested in Artificial Intelligence, Machine Learning and Software Development.
+
+- Exploring AI, ML, Deep Learning and Generative AI.
+- Interested in Explainable AI and Computer Vision.
+- Building practical projects using modern technologies.
+- Learning and experimenting with new tools and frameworks.
 
 ---
 
@@ -30,41 +31,44 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**AI / Machine Learning**
+**AI & Machine Learning**
 
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge)
+![Explainable AI](https://img.shields.io/badge/Explainable_AI-008080?style=for-the-badge)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
 
-**Web Development & Tools**
+**Development & Tools**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 ---
 
 ## Featured Projects
 
-### Waste Segregation Using Deep Learning
-- Computer vision-based waste detection and classification.
-- Exploring YOLO-based object detection.
+### 1. Resume Screening Using Explainable AI
+An AI-powered resume screening project that combines candidate evaluation with Explainable AI to make predictions more interpretable.
 
-### Neo-Pop URL Shortener
-- Serverless URL shortening application.
-- Built using Next.js, Firebase and Tailwind CSS.
+**Focus:** Machine Learning | Explainable AI | Resume Analysis
 
-### Spam Email Detection
-- Machine learning-based spam classification.
-- Uses Python and K-Nearest Neighbors (KNN).
+### 2. Serverless URL Shortener
+A serverless web application that converts long URLs into shorter, shareable links with URL management and analytics.
 
-### Chat Application
-- A JavaScript-based chat application.
+**Focus:** Next.js | Firebase | Serverless Architecture
+
+### 3. AI News Aggregator
+An AI-powered news aggregation application designed to collect and organize news content in one place.
+
+**Focus:** Artificial Intelligence | News Aggregation | Web Development
+
+### 4. Waste Segregation Using YOLO
+A computer vision project that uses YOLO-based object detection to identify and classify different types of waste.
+
+**Focus:** Deep Learning | YOLO | Computer Vision
 
 ---
 
@@ -72,11 +76,11 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ayushmaan-2005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ayushmaan-2005&show_icons=true&theme=tokyonight&hide_border=true" />
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushmaan-2005&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=ayushmaan-2005&theme=tokyonight&hide_border=true" />
+<img width="95%" src="https://streak-stats.demolab.com/?user=ayushmaan-2005&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -92,10 +96,8 @@
 
 </div>
 
----
-
 <div align="center">
 
-### "Building, Learning, and Innovating."
+*Building. Learning. Innovating.*
 
 </div>
