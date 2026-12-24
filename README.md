@@ -6,7 +6,7 @@
 <div align="center">
 
 # Welcome to my GitHub Profile
-### Computer Science Engineering Student | AI/ML Developer
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Interested+in+Explainable+AI+%26+GenAI;Turning+Ideas+Into+Projects" />
 
