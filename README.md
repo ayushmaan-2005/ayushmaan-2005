@@ -1,4 +1,8 @@
+<div align="center">
 
+<img src="./github-banner.png" width="100%" alt="Ayushmaan Joshi - AI/ML Developer"/>
+
+</div>
 <div align="center">
 
 # Hi, I'm Ayushmaan Joshi
