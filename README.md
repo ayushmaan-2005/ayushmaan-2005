@@ -54,7 +54,16 @@ I'm a Computer Science Engineering student interested in Artificial Intelligence
 ## 🚀 Recently Worked On
 
 <!-- LATEST-REPO:START -->
-Loading latest repository...
+
+### [Text-Cleanup-Box](https://github.com/ayushmaan-2005/Text-Cleanup-Box)
+
+Cleans up text copied from PDFs: broken lines, split words and extra spaces. Runs in your browser.
+
+**Primary language:** HTML  
+**Last pushed:** 2026-12-25
+
+[View repository →](https://github.com/ayushmaan-2005/Text-Cleanup-Box)
+
 <!-- LATEST-REPO:END -->
 
 ---
@@ -62,7 +71,71 @@ Loading latest repository...
 ## 🚀 Featured Projects
 
 <!-- FEATURED-PROJECTS:START -->
-Loading featured projects...
+
+### [Text-Cleanup-Box](https://github.com/ayushmaan-2005/Text-Cleanup-Box)
+
+Cleans up text copied from PDFs: broken lines, split words and extra spaces. Runs in your browser.
+
+**Primary language:** HTML  
+**Last pushed:** 2026-12-25
+
+[View repository →](https://github.com/ayushmaan-2005/Text-Cleanup-Box)
+
+---
+
+### [Waste-Segregation-YOLO](https://github.com/ayushmaan-2005/Waste-Segregation-YOLO)
+
+A deep learning-based waste detection and classification system using YOLO and computer vision.
+
+**Primary language:** Python  
+**Last pushed:** 2026-12-15
+
+[View repository →](https://github.com/ayushmaan-2005/Waste-Segregation-YOLO)
+
+---
+
+### [Resume-Screening-Explainable-AI](https://github.com/ayushmaan-2005/Resume-Screening-Explainable-AI)
+
+An AI-based resume screening system integrating Explainable AI for interpretable candidate evaluation.
+
+**Primary language:** Jupyter Notebook  
+**Last pushed:** 2026-12-15
+
+[View repository →](https://github.com/ayushmaan-2005/Resume-Screening-Explainable-AI)
+
+---
+
+### [AI-News-Aggregator](https://github.com/ayushmaan-2005/AI-News-Aggregator)
+
+An AI-powered news aggregation platform designed to collect, organize and present news content.
+
+**Primary language:** JavaScript  
+**Last pushed:** 2026-12-15
+
+[View repository →](https://github.com/ayushmaan-2005/AI-News-Aggregator)
+
+---
+
+### [Serverless-URL-Shortener](https://github.com/ayushmaan-2005/Serverless-URL-Shortener)
+
+A serverless URL shortening application with link management, redirection and analytics.
+
+**Primary language:** TypeScript  
+**Last pushed:** 2026-12-15
+
+[View repository →](https://github.com/ayushmaan-2005/Serverless-URL-Shortener)
+
+---
+
+### [Chat-App](https://github.com/ayushmaan-2005/Chat-App)
+
+No description provided yet.
+
+**Primary language:** JavaScript  
+**Last pushed:** 2025-03-23
+
+[View repository →](https://github.com/ayushmaan-2005/Chat-App)
+
 <!-- FEATURED-PROJECTS:END -->
 
 ---
