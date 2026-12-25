@@ -1,5 +1,4 @@
-
-name: Update Latest Repository
+name: Update GitHub Profile
 
 on:
   schedule:
@@ -17,7 +16,7 @@ jobs:
       - name: Checkout profile repository
         uses: actions/checkout@v4
 
-      - name: Update latest repository
+      - name: Update README sections
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -43,7 +42,7 @@ jobs:
 
             const repos = await response.json();
 
-            const latest = repos
+            const eligibleRepos = repos
               .filter(repo =>
                 !repo.fork &&
                 !repo.archived &&
@@ -51,42 +50,77 @@ jobs:
               )
               .sort((a, b) =>
                 new Date(b.pushed_at) - new Date(a.pushed_at)
-              )[0];
+              );
 
-            if (!latest) {
-              throw new Error("No repository found.");
+            if (eligibleRepos.length === 0) {
+              throw new Error("No eligible repositories found.");
             }
 
-            const date = new Date(latest.pushed_at)
-              .toISOString()
-              .slice(0, 10);
+            function formatRepo(repo) {
+              const date = new Date(repo.pushed_at)
+                .toISOString()
+                .slice(0, 10);
 
-            const section = `### [${latest.name}](${latest.html_url})
+              return `### [${repo.name}](${repo.html_url})
 
-          ${latest.description || "No description provided yet."}
+          ${repo.description || "No description provided yet."}
 
-          **Primary language:** ${latest.language || "Not specified"}  
+          **Primary language:** ${repo.language || "Not specified"}  
           **Last pushed:** ${date}
 
-          [View repository →](${latest.html_url})`;
-
-            const readmePath = "README.md";
-            let readme = fs.readFileSync(readmePath, "utf8");
-
-            const start = "<!-- LATEST-REPO:START -->";
-            const end = "<!-- LATEST-REPO:END -->";
-
-            if (!readme.includes(start) || !readme.includes(end)) {
-              throw new Error("README markers not found.");
+          [View repository →](${repo.html_url})`;
             }
 
-            const before = readme.split(start)[0];
-            const after = readme.split(end)[1];
+            function replaceSection(readme, start, end, content) {
+              const startIndex = readme.indexOf(start);
+              const endIndex = readme.indexOf(end);
 
-            readme = `${before}${start}\n${section}\n${end}${after}`;
+              if (
+                startIndex === -1 ||
+                endIndex === -1 ||
+                endIndex < startIndex
+              ) {
+                throw new Error(`README markers missing: ${start}`);
+              }
 
-            fs.writeFileSync(readmePath, readme);
-            console.log(`Updated README with ${latest.name}`);
+              const contentStart = startIndex + start.length;
+
+              return (
+                readme.slice(0, contentStart) +
+                "\n\n" +
+                content +
+                "\n\n" +
+                readme.slice(endIndex)
+              );
+            }
+
+            const latestRepo = eligibleRepos[0];
+
+            const featuredRepos = eligibleRepos.slice(0, 6);
+
+            let readme = fs.readFileSync("README.md", "utf8");
+
+            readme = replaceSection(
+              readme,
+              "<!-- LATEST-REPO:START -->",
+              "<!-- LATEST-REPO:END -->",
+              formatRepo(latestRepo)
+            );
+
+            readme = replaceSection(
+              readme,
+              "<!-- FEATURED-PROJECTS:START -->",
+              "<!-- FEATURED-PROJECTS:END -->",
+              featuredRepos.map(formatRepo).join("\n\n---\n\n")
+            );
+
+            fs.writeFileSync("README.md", readme);
+
+            console.log(`Recently worked on: ${latestRepo.name}`);
+            console.log(
+              "Featured projects:",
+              featuredRepos.map(repo => repo.name).join(", ")
+            );
           }
 
           main().catch(error => {
@@ -95,10 +129,10 @@ jobs:
           });
           NODE
 
-      - name: Commit and push changes
+      - name: Commit and push README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --cached --quiet || git commit -m "Update latest repository"
+          git diff --cached --quiet || git commit -m "Update dynamic GitHub projects"
           git push
