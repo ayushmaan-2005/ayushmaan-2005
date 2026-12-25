@@ -1,12 +1,12 @@
-<div align="center">
+ <div align="center">
 
 <img src="./github-banner.png" width="100%" alt="Ayushmaan Joshi - AI/ML Developer"/>
 
 </div>
+
 <div align="center">
 
 # Welcome to my GitHub Profile
-
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Projects;Interested+in+Explainable+AI+%26+GenAI;Turning+Ideas+Into+Projects" />
 
@@ -51,24 +51,36 @@ I'm a Computer Science Engineering student interested in Artificial Intelligence
 
 ---
 
+## 🚀 Recently Worked On
+
+<!-- LATEST-REPO:START -->
+Loading latest repository...
+<!-- LATEST-REPO:END -->
+
+---
+
 ## Featured Projects
 
 ### 1. Resume Screening Using Explainable AI
+
 An AI-powered resume screening project that combines candidate evaluation with Explainable AI to make predictions more interpretable.
 
 **Focus:** Machine Learning | Explainable AI | Resume Analysis
 
 ### 2. Serverless URL Shortener
+
 A serverless web application that converts long URLs into shorter, shareable links with URL management and analytics.
 
 **Focus:** Next.js | Firebase | Serverless Architecture
 
 ### 3. AI News Aggregator
+
 An AI-powered news aggregation application designed to collect and organize news content in one place.
 
 **Focus:** Artificial Intelligence | News Aggregation | Web Development
 
 ### 4. Waste Segregation Using YOLO
+
 A computer vision project that uses YOLO-based object detection to identify and classify different types of waste.
 
 **Focus:** Deep Learning | YOLO | Computer Vision
@@ -95,6 +107,10 @@ A computer vision project that uses YOLO-based object detection to identify and 
 
 <a href="https://github.com/ayushmaan-2005">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/ayushmaan-joshi-7527483b2/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
