@@ -54,7 +54,14 @@ I'm a Computer Science Engineering student interested in Artificial Intelligence
 ## 🚀 Recently Worked On
 
 <!-- LATEST-REPO:START -->
-Loading latest repository...
+### [Text-Cleanup-Box](https://github.com/ayushmaan-2005/Text-Cleanup-Box)
+
+Cleans up text copied from PDFs: broken lines, split words and extra spaces. Runs in your browser.
+
+**Primary language:** HTML  
+**Last pushed:** 2026-12-25
+
+[View repository →](https://github.com/ayushmaan-2005/Text-Cleanup-Box)
 <!-- LATEST-REPO:END -->
 
 ---
