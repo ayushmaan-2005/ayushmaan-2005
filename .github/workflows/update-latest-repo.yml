@@ -1,0 +1,104 @@
+
+name: Update Latest Repository
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Update latest repository
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node <<'NODE'
+          const fs = require("fs");
+
+          async function main() {
+            const username = "ayushmaan-2005";
+
+            const response = await fetch(
+              `https://api.github.com/users/${username}/repos?sort=pushed&direction=desc&per_page=100`,
+              {
+                headers: {
+                  Accept: "application/vnd.github+json",
+                  Authorization: `Bearer ${process.env.GITHUB_TOKEN}`
+                }
+              }
+            );
+
+            if (!response.ok) {
+              throw new Error(`GitHub API error: ${response.status}`);
+            }
+
+            const repos = await response.json();
+
+            const latest = repos
+              .filter(repo =>
+                !repo.fork &&
+                !repo.archived &&
+                repo.name !== username
+              )
+              .sort((a, b) =>
+                new Date(b.pushed_at) - new Date(a.pushed_at)
+              )[0];
+
+            if (!latest) {
+              throw new Error("No repository found.");
+            }
+
+            const date = new Date(latest.pushed_at)
+              .toISOString()
+              .slice(0, 10);
+
+            const section = `### [${latest.name}](${latest.html_url})
+
+          ${latest.description || "No description provided yet."}
+
+          **Primary language:** ${latest.language || "Not specified"}  
+          **Last pushed:** ${date}
+
+          [View repository →](${latest.html_url})`;
+
+            const readmePath = "README.md";
+            let readme = fs.readFileSync(readmePath, "utf8");
+
+            const start = "<!-- LATEST-REPO:START -->";
+            const end = "<!-- LATEST-REPO:END -->";
+
+            if (!readme.includes(start) || !readme.includes(end)) {
+              throw new Error("README markers not found.");
+            }
+
+            const before = readme.split(start)[0];
+            const after = readme.split(end)[1];
+
+            readme = `${before}${start}\n${section}\n${end}${after}`;
+
+            fs.writeFileSync(readmePath, readme);
+            console.log(`Updated README with ${latest.name}`);
+          }
+
+          main().catch(error => {
+            console.error(error);
+            process.exit(1);
+          });
+          NODE
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Update latest repository"
+          git push
